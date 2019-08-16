@@ -19,30 +19,30 @@ COLOURRGB
 16711690
 IES Office L04 ext
 8 6
- 2.537590 -1.411210 39.930000
- 2.537590 -7.536209 39.930000
- 6.587590 -7.536209 39.930000
- 6.587590 -1.411210 39.930000
- 2.537590 -7.536209 43.560000
- 2.537590 -1.411210 43.560000
- 6.587590 -1.411210 43.560000
- 6.587590 -7.536209 43.560000
-4 4 7 8 3
+ 2.54 -7.53 39.93
+ 6.59 -7.53 39.93
+ 6.59 -7.53 43.56
+ 2.54 -7.53 43.56
+ 6.59 -1.41 39.93
+ 6.59 -1.41 43.56
+ 2.54 -1.41 39.93
+ 2.54 -1.41 43.56
+4 1 2 3 4 
 0
-4 1 6 7 4
+4 3 2 5 6 
 0
-4 2 5 6 1
+4 6 5 7 8 
 0
-4 3 8 5 2
+4 1 4 8 7 
 1
 4 0
  2.875000 0.150000
  3.875000 0.150000
  3.875000 2.850000
  2.875000 2.850000
-4 7 6 5 8
+4 7 5 2 1 
 0
-4 2 1 4 3
+4 4 3 6 8 
 0 
 ```
 
@@ -67,14 +67,14 @@ The space is defined by its name, and the coordinates which make up the panels t
 ```
 IES Office L04 ext
 8 6
- 2.537590 -1.411210 39.930000
- 2.537590 -7.536209 39.930000
- 6.587590 -7.536209 39.930000
- 6.587590 -1.411210 39.930000
- 2.537590 -7.536209 43.560000
- 2.537590 -1.411210 43.560000
- 6.587590 -1.411210 43.560000
- 6.587590 -7.536209 43.560000
+ 2.54 -7.53 39.93
+ 6.59 -7.53 39.93
+ 6.59 -7.53 43.56
+ 2.54 -7.53 43.56
+ 6.59 -1.41 39.93
+ 6.59 -1.41 43.56
+ 2.54 -1.41 39.93
+ 2.54 -1.41 43.56
 ```
 The first line is the space name, preceded by `IES ` at the start. The rest of the string defines the name of the space.
 
@@ -88,7 +88,7 @@ Each space then defines the panels which make up the space. The number of panels
 A panel is defined by 2 lines as a minimum.
 
 ```
-4 4 7 8 3
+4 1 2 3 4 
 0
 ```
 
@@ -100,7 +100,7 @@ The second line displays the number of openings (windows, doors, holes) that the
 If a panel does have openings, then the second line of the example above contains the number of openings hosted by the panel. See below as an example panel with an opening.
 
 ```
-4 3 8 5 2
+4 1 4 8 7 
 1
 4 0
  2.875000 0.150000
