@@ -92,7 +92,7 @@ A panel is defined by 2 lines as a minimum.
 0
 ```
 
-The first number on the first line states how many coordinates are needed to draw the panel. The remaining numbers are references to the list of coordinates for the space. This example is saying, for the given panel, draw it using coordinates 4, 7, 8, and 3 from the space coordinates list. The order of these points is counter-clockwise when viewing from within the space (i.e. ensure the normal of the panel is pointing away from the space).
+The first number on the first line states how many coordinates are needed to draw the panel. The remaining numbers are references to the list of coordinates for the space. This example is saying, for the given panel, draw it using coordinates 1, 2, 3, and 4 from the space coordinates list. The order of these points is counter-clockwise when viewing from within the space (i.e. ensure the normal of the panel is pointing away from the space).
 
 The second line displays the number of openings (windows, doors, holes) that the panel hosts. In this example, the panel hosts no openings, so the number is 0.
 
